@@ -1,5 +1,3 @@
-# PIA01-Hola-Mundo
-Introducción a la programación de inteligencia artificial.
 # 🐍 Hola Mundo en Python
 
 ## 📝 Descripción de la tarea
